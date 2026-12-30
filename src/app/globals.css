@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #05070d;
+  --bg-panel: rgba(12, 16, 28, 0.72);
+  --bg-panel-solid: #0c101c;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-glow: rgba(56, 189, 248, 0.35);
+  --accent-cyan: #38bdf8;
+  --accent-indigo: #818cf8;
+  --accent-violet: #a78bfa;
+  --accent-emerald: #34d399;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-deep);
+  color: #e2e8f0;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Subtle dot grid background */
+.bg-grid-dots {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Ambient animated aurora orbs */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -22px, 0) scale(1.08);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-24px, 18px, 0) scale(1.06);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.aurora-orb-1 {
+  animation: floatSlow 16s ease-in-out infinite;
+}
+
+.aurora-orb-2 {
+  animation: floatReverse 20s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: var(--bg-panel);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-subtle);
+}
+
+.glass-card {
+  background: rgba(15, 21, 36, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.shimmer-badge {
+  background: linear-gradient(
+    90deg,
+    rgba(56, 189, 248, 0.12),
+    rgba(129, 140, 248, 0.25),
+    rgba(56, 189, 248, 0.12)
+  );
+  background-size: 200% 100%;
+  animation: shimmer 4s linear infinite;
+}
+
+/* Markdown styling inside chat bubbles */
+.rag-prose h1,
+.rag-prose h2,
+.rag-prose h3 {
+  font-weight: 600;
+  color: #f8fafc;
+  margin-top: 0.6rem;
+  margin-bottom: 0.4rem;
+}
+.rag-prose h3 {
+  font-size: 0.96rem;
+}
+.rag-prose p {
+  margin-bottom: 0.55rem;
+  line-height: 1.62;
+}
+.rag-prose ul,
+.rag-prose ol {
+  margin-left: 1.15rem;
+  margin-bottom: 0.55rem;
+  list-style-type: disc;
+}
+.rag-prose ol {
+  list-style-type: decimal;
+}
+.rag-prose li {
+  margin-bottom: 0.3rem;
+  line-height: 1.58;
+}
+.rag-prose code {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.8em;
+  background: rgba(56, 189, 248, 0.12);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.35rem;
+}
+.rag-prose blockquote {
+  border-left: 2px solid #818cf8;
+  padding-left: 0.75rem;
+  color: #94a3b8;
+  margin: 0.5rem 0;
+  font-style: italic;
+}
+.rag-prose strong {
+  color: #f1f5f9;
+  font-weight: 600;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.45);
+}
