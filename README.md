@@ -4,13 +4,15 @@
 
 **An animated, multi-agent RAG & Data Intelligence Studio built for verifiable Document Q&A, interactive analytics, process flowcharts, and knowledge graph exploration.**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://cognos-intelligent-knowledge-retriv.vercel.app/)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs)](https://nextjs.org/)
 [![React 19](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animated-FF0055?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
-[![Deploy with Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FManojdokala%2FAgentic-AI-for-Intelligent-Knowledge-Retrieval)
 
 <br />
+
+### 🌐 Live App: [cognos-intelligent-knowledge-retriv.vercel.app](https://cognos-intelligent-knowledge-retriv.vercel.app/)
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FManojdokala%2FAgentic-AI-for-Intelligent-Knowledge-Retrieval)
 
@@ -143,4 +145,4 @@ The original FastAPI + Streamlit + ChromaDB backend is preserved and fixed under
 
 ## 👤 Author
 
-**Manoj Dokala** — [GitHub](https://github.com/Manojdokala)
+**Manoj Dokala** — [GitHub](https://github.com/Manojdokala) · [Live Demo](https://cognos-intelligent-knowledge-retriv.vercel.app/)
